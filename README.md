@@ -29,6 +29,7 @@ The setup follows best practices for running Kubernetes workloads in AWS, with w
 
 Project Structure
 
+```
 AWS-EKS-INFRA-DEPLOYMENT
 │
 ├── backend
@@ -51,6 +52,7 @@ AWS-EKS-INFRA-DEPLOYMENT
 ├── variables.tf
 ├── output.tf
 └── README.md
+```
 
 =====================================================================================
 
@@ -79,27 +81,39 @@ Before running this project, ensure you have the following installed:
 
 Deployment Steps
 1. Clone the repository
+```
 git clone https://github.com/your-username/terraform-eks-infra.git
 cd terraform-eks-infra
+```
 
 2. Initialize Terraform
+```
 terraform init
+```
 
 3. Validate the configuration
+```
 terraform validate
+```
 
 4. Plan the infrastructure
+```
 terraform plan
+```
 
 5. Deploy the infrastructure
+```
 terraform apply
+```
 
 =====================================================================================
 
 Technologies Used
+```
 - Terraform
 - AWS EKS
 - AWS VPC
 - Amazon S3
 - DynamoDB
 - Infrastructure as Code (IaC)
+```
