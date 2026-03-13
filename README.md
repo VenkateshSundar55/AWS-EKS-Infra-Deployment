@@ -82,7 +82,7 @@ Before running this project, ensure you have the following installed:
 Deployment Steps
 1. Clone the repository
 ```
-git clone https://github.com/your-username/terraform-eks-infra.git
+git clone https://github.com/VenkateshSundar55/AWS-EKS-Infra-Deployment.git
 cd terraform-eks-infra
 ```
 
