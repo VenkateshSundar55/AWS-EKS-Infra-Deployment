@@ -1,4 +1,4 @@
-.terraform/*
+.terraform/
 *.tfstate
 *.tfstate.*
 terraform.tfvars
@@ -8,4 +8,4 @@ terraform.tfstate.backup
 terraform.tfstate
 .terraform
 .terraform.lock.hcl
-terraform*
+.terraform*
